@@ -67,3 +67,33 @@ Two existing implementations were used for Gaussian Splatting:
 - SeaFree-GS: https://github.com/deng-ai-lab/SeaFree-GS
 For installation and setup, refer to the instructions in the original repositories.
 
+
+### Reconstruction results
+
+<table>
+  <tr>
+    <th>Gaussian Splatting</th>
+    <th>SeaFRE</th>
+    <th>Photogrammetry</th>
+  </tr>
+  <tr>
+    <td><img src="docs/splatfacto.gif" width="280"></td>
+    <td><img src="docs/seafree.gif" width="280"></td>
+    <td><img src="docs/meshroom.gif" width="280"></td>
+  </tr>
+</table>
+
+### Point cloud completeness compared to ground truth
+
+<table>
+  <tr>
+    <th>Gaussian Splatting</th>
+    <th>SeaFRE</th>
+    <th>Photogrammetry</th>
+  </tr>
+  <tr>
+    <td><img src="docs/splatfacto_completeness.gif" width="280"></td>
+    <td><img src="docs/seafree_completeness.gif" width="280"></td>
+    <td><img src="docs/meshroom_complteness.gif" width="280"></td>
+  </tr>
+</table>
