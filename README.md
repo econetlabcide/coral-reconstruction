@@ -88,7 +88,7 @@ For installation and setup, refer to the instructions in the original repositori
 <table>
   <tr>
     <th>Gaussian Splatting</th>
-    <th>SeaFRE</th>
+    <th>SeaFree-GS</th>
     <th>Photogrammetry</th>
   </tr>
   <tr>
