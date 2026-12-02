@@ -1,12 +1,11 @@
-
-
-
 % for the dataset (video -> sample frames)
-% (nn2026) C:\Users\30697>ffmpeg -version
+% (base) C:\Users\USERNAME>ffmpeg -version
 % ffmpeg version 8.0
-ffmpeg -i "GX011004.mp4" -vf fps=2 "frame_%03d.png"
+
+ffmpeg -i "INPUT_PATH\GX011004.mp4" -vf fps=2 "OUTPUT_PATH\frame_%03d.png"
 
 % colmap pipeline
+% CREATE COLMAP ENVIRONMENT
 
 conda create -n colmap -c conda-forge colmap
 
