@@ -24,6 +24,7 @@ gopro_underwater/
 ├── export_seafree-gs.py     # Script for exporting a .ply for the SeaFree-GS model
 ├── export_splats.py         # Script for exporting a .ply for the splatfacto model
 ├── feature_matching.py      # Script to visualise the feature matching after running colmap instructions
+├── select_sharp_frames.py   # Removes blurry frames, with one fixed threshold (Sharpness of an image = variance of the Laplacian)
 ├── sphere.py                # Cleans everything below a certain radius, exports a cleaned mesh, .ply 
 └── splatfacto.py            # Script related to the Splatfacto configuration, runs the model
    
